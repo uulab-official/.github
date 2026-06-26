@@ -123,7 +123,7 @@ Information and data platforms
 | Link | URL |
 |------|-----|
 | 🌐 Website | https://uulab.co.kr |
-| 📧 Email | contact@uulab.co.kr |
+| 📧 Email | uulab.official@gmail.com |
 | 👥 Organization | https://github.com/uulab-official |
 | 📚 Projects | [Browse All →](https://github.com/orgs/uulab-official/repositories) |
 
