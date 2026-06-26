@@ -79,7 +79,6 @@ Developer tools and utilities
 
 ### 🎨 **Design & Content**
 Creative content and design projects
-- **[tarot](https://github.com/uulab-official/tarot)** - Digital tarot cards
 - **[city](https://github.com/uulab-official/city)** - Urban planning tool
 - **[prism](https://github.com/uulab-official/prism)** - Color & design system
 - **[studio](https://github.com/uulab-official/studio)** - Creative studio platform
@@ -106,49 +105,6 @@ Information and data platforms
 | **JavaScript** | 5+ | Frontend, Scripting |
 | **HTML/CSS** | 3+ | Static sites, Styling |
 | **PHP** | 1+ | Backend services |
-
----
-
-## 🌟 Featured Projects
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-### 🎯 Wellness
-Health & wellness management platform
-
-[→ View Repository](https://github.com/uulab-official/wellness)
-
-</td>
-<td align="center" width="50%">
-
-### 🤖 AIStudio
-AI-powered content creation
-
-[→ View Repository](https://github.com/uulab-official/aistudio)
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 📱 AgentHub
-Mobile agent platform
-
-[→ View Repository](https://github.com/uulab-official/agenthub)
-
-</td>
-<td align="center" width="50%">
-
-### ✍️ BlogPilot
-AI blogging assistant
-
-[→ View Repository](https://github.com/uulab-official/blogpilot)
-
-</td>
-</tr>
-</table>
 
 ---
 
