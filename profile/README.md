@@ -17,6 +17,7 @@
 
 ### 📱 **Mobile Apps** (Dart & Kotlin)
 Cross-platform mobile applications with rich user experiences
+<!-- Private Projects - Comment out
 - **[mbti-app](https://github.com/uulab-official/mbti-app)** - MBTI personality analysis
 - **[travel](https://github.com/uulab-official/travel)** - Travel planning & exploration
 - **[agenthub](https://github.com/uulab-official/agenthub)** - Agent management platform
@@ -24,9 +25,11 @@ Cross-platform mobile applications with rich user experiences
 - **[commute](https://github.com/uulab-official/commute)** - Commute tracking & optimization
 - **[education](https://github.com/uulab-official/education)** - Learning management
 - **[houseinfo](https://github.com/uulab-official/houseinfo)** - Real estate information
+-->
 
 ### 🖥️ **Web & Full-Stack Projects** (TypeScript/JavaScript)
 Modern web applications and platforms
+<!-- Private Projects - Comment out
 - **[wellness](https://github.com/uulab-official/wellness)** - Health & wellness management (wellness.uulab.co.kr)
 - **[blogpilot](https://github.com/uulab-official/blogpilot)** - AI-powered blogging platform
 - **[aistudio](https://github.com/uulab-official/aistudio)** - AI content creation studio
@@ -36,61 +39,76 @@ Modern web applications and platforms
 - **[voice-studio](https://github.com/uulab-official/voice-studio)** - Voice processing & synthesis
 - **[sketch](https://github.com/uulab-official/sketch)** - Digital sketching platform
 - **[artflow](https://github.com/uulab-official/artflow)** - Creative flow workspace
+-->
 
 ### 🤖 **AI & Machine Learning**
 Cutting-edge AI/ML projects and tools
+<!-- Private Projects - Comment out
 - **[web-stable-diffusion](https://github.com/uulab-official/web-stable-diffusion)** - Browser-based image generation
 - **[webllm](https://github.com/uulab-official/webllm)** - LLM inference in the browser
 - **[llmfit](https://github.com/uulab-official/llmfit)** - LLM fine-tuning framework
 - **[local-video-studio](https://github.com/uulab-official/local-video-studio)** - Local video processing
 - **[camera-agent](https://github.com/uulab-official/camera-agent)** - Vision-based agent system
+-->
 
 ### 🔧 **Backend Services** (Python, TypeScript, Kotlin)
 Robust backend infrastructure and microservices
+<!-- Private Projects - Comment out
 - **[newsbrief-server](https://github.com/uulab-official/newsbrief-server)** - News aggregation service
 - **[mbti-server](https://github.com/uulab-official/mbti-server)** - MBTI analysis backend
 - **[caregiver-server](https://github.com/uulab-official/caregiver-server)** - Healthcare backend
 - **[trading](https://github.com/uulab-official/trading)** - Trading system & analysis
 - **[dinosaur](https://github.com/uulab-official/dinosaur)** - Legacy system management
+-->
 
 ### 🎮 **Creative & Gaming**
 Entertainment and creative tools
+<!-- Private Projects - Comment out
 - **[tarot](https://github.com/uulab-official/tarot)** - Digital tarot reading
 - **[party](https://github.com/uulab-official/party)** - Party game platform
 - **[meme](https://github.com/uulab-official/meme)** - Meme generator & editor
 - **[retrogame](https://github.com/uulab-official/retrogame)** - Retro gaming collection
 - **[coloring](https://github.com/uulab-official/coloring)** - Digital coloring book
+-->
 
 ### 📊 **Enterprise Solutions**
 Business-critical systems and tools
+<!-- Private Projects - Comment out
 - **[erp](https://github.com/uulab-official/erp)** - Enterprise Resource Planning
 - **[hospital](https://github.com/uulab-official/hospital)** - Hospital management system
 - **[justice](https://github.com/uulab-official/justice)** - Legal case management
 - **[food-statistics](https://github.com/uulab-official/food-statistics)** - Food industry analytics
 - **[contract-analysis](https://github.com/uulab-official/contract-analysis)** - Contract intelligence
+-->
 
 ### 📍 **Utility & Tools**
 Developer tools and utilities
+<!-- Private Projects - Comment out
 - **[github-customizer](https://github.com/uulab-official/github-customizer)** - GitHub profile customization
 - **[create-templates](https://github.com/uulab-official/create-templates)** - Project templates
 - **[certificates](https://github.com/uulab-official/certificates)** - iOS certificate management
 - **[launchlab](https://github.com/uulab-official/launchlab)** - Project launcher
 - **[urlfolio](https://github.com/uulab-official/urlfolio)** - URL portfolio builder
+-->
 
 ### 🎨 **Design & Content**
 Creative content and design projects
+<!-- Private Projects - Comment out
 - **[city](https://github.com/uulab-official/city)** - Urban planning tool
 - **[prism](https://github.com/uulab-official/prism)** - Color & design system
 - **[studio](https://github.com/uulab-official/studio)** - Creative studio platform
 - **[journal](https://github.com/uulab-official/journal)** - Digital journaling
+-->
 
 ### 🌍 **Discovery & Analytics**
 Information and data platforms
+<!-- Private Projects - Comment out
 - **[newslens](https://github.com/uulab-official/newslens)** - News analysis platform
 - **[sitepulse](https://github.com/uulab-official/sitepulse)** - Website monitoring
 - **[tidemap](https://github.com/uulab-official/tidemap)** - Geographic data visualization
 - **[solar](https://github.com/uulab-official/solar)** - Energy analytics
 - **[certification-radar](https://github.com/uulab-official/certification-radar)** - Credential tracking
+-->
 
 ---
 
